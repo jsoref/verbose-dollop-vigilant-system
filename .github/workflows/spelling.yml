@@ -76,7 +76,7 @@ jobs:
   spelling:
     name: Check Spelling
     permissions:
-      contents: read
+      contents: write
       pull-requests: read
       actions: read
       security-events: write
